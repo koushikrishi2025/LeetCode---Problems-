@@ -1,7 +1,6 @@
 class Solution {
     public int numIslands(char[][] grid) {
         int m = grid.length, n = grid[0].length;
-
         boolean[][] visited = new boolean[m][n];
         int count = 0;
 
@@ -9,7 +8,7 @@ class Solution {
             for(int j = 0; j < n; j++){
                 if(grid[i][j] == '1' && !visited[i][j]){
                     count++;
-                    dfs(grid,i,j,visited);
+                    dfs(grid, i, j, visited);
                 }
             }
         }
